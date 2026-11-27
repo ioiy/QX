@@ -1,22 +1,16 @@
-// WeTalk 自动签到与视频奖励（30.6.3）
-// 原作者：TG@ZenMoFiShi ；本文件仅供个人学习自用，请勿商用或二次传播。
-// 用法：上传到你自己的 GitHub 后，把下面 YOUR_USER / YOUR_REPO 换成你的，branch 按需（默认 main）。
+//2026/09/15
 /*
-============================================================
- Quantumult X 配置（脚本托管到你自己的 GitHub 后使用）
+@Name：WeTalk 自动签到与视频奖励（30.6.3）
+@Based on：TG@ZenMoFiShi
 
 [rewrite_local]
-^https:\/\/api\.wetalkapp\.com\/app\/(?:queryBalanceAndBonus|checkIn|videoBonus) url script-request-header https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/WeTalk.js
+^https:\/\/api\.wetalkapp\.com\/app\/(?:queryBalanceAndBonus|checkIn|videoBonus) url script-request-header WeTalk_2026-09-15.js
 
 [task_local]
-20 8,20 * * * https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/WeTalk.js, tag=WeTalk签到, enabled=true
+20 8,20 * * * WeTalk_2026-09-15.js, tag=WeTalk签到, enabled=true
 
-[mitm]
+[MITM]
 hostname = api.wetalkapp.com
-
- 注意：script-request-header 和 [task_local] 后面必须是【完整 raw 链接】，
- 或者 QX 本地已安装的同名 .js 文件；只写一个文件名就会报「该文件不存在」。
-============================================================
 */
 
 const scriptName = 'WeTalk';

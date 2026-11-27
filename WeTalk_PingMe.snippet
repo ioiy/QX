@@ -1,0 +1,4 @@
+; WeTalk + PingMe 重写资源（含 MITM 域名）
+hostname = api.wetalkapp.com, api.pingmeapp.net
+^https:\/\/api\.wetalkapp\.com\/app\/(?:queryBalanceAndBonus|checkIn|videoBonus) url script-request-header https://raw.githubusercontent.com/ioiy/QX/main/WeTalk.js
+^https:\/\/api\.pingmeapp\.net\/app\/queryBalanceAndBonus url script-request-header https://raw.githubusercontent.com/ioiy/QX/main/PingMe.js
