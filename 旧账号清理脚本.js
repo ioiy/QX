@@ -2,7 +2,7 @@
  * QX 账号清理脚本 v2（WeTalk + PingMe）
  * MODE: 'list' 只看 | 'dedup' 按邮箱去重(每邮箱留最新) | 'clean' 只删无邮箱 | 'wipe' 全清
  */
-const MODE = 'list';   // 先 'list'，确认后改 'dedup' 再跑
+const MODE = 'dedup';   // 先 'list'，确认后改 'dedup' 再跑
 
 const KEYS = ['wetalk_accounts_v1', 'pingme_accounts_v1'];
 
